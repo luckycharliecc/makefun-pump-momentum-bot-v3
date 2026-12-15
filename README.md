@@ -14,7 +14,7 @@ Exits are mechanical: sell everything at +60% over cost, at -25% under cost, or 
 
 ## Run it
 
-The grader runs `python3 -P -s main.py`; the bot speaks the replay protocol on stdin/stdout via the vendored SDK in `vendor/`. Synthetic checks:
+The grader runs `python3 -P -s main.py`; the bot speaks the replay protocol on stdin/stdout via the vendored SDK in `vendor/`. Synthetic checks (entry filter, take-profit, thin-curve rejection):
 
 ```sh
 python3 -B test_bot.py
